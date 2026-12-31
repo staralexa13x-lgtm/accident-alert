@@ -1,0 +1,1 @@
+{"type":"module","scripts":{"start":"node server.js","sim":"node sim.js"},"dependencies":{"bcryptjs":"^2.4.3","express-rate-limit":"^7.5.0","mongodb":"^6.12.0","cors":"^2.8.5","express":"^4.21.2","jsonwebtoken":"^9.0.2","socket.io":"^4.8.1"}}
